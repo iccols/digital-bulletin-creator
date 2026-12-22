@@ -7,7 +7,7 @@ A self-contained progressive web app (PWA) for churches that makes the weekly di
 
 Everything runs in the browser. Nothing is uploaded.
 
-**Current version:** 1.12
+**Current version:** 1.13
 
 ## Install
 
